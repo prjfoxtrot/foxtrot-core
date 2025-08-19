@@ -1,0 +1,18 @@
+# Changelog · foxtrot-core
+
+This file follows [Keep a Changelog 1.1.0](https://keepachangelog.com/en/1.1.0/)
+and [Semantic Versioning 2.0](https://semver.org).
+
+## [Unreleased]
+<!-- Add new entries above this line -->
+
+---
+
+## [0.1.0] – 2025-07-30
+### Added
+- Initial extraction from the Foxtrot monorepo:
+  - `bitgen` – parallel fuzzer orchestration + SQLite artefact store.
+  - `bitmap` – feature builders, clustering & metric registry, Jupyter widgets.
+
+### Notes
+- Pre-1.0: public API surface is not yet frozen.
